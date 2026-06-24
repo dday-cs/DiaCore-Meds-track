@@ -1,0 +1,12 @@
+Meeting 01 - 12 June 2026
+
+Decision:
+The project will focus on diabetes management instead of general lifestyle diseases.
+
+Reason:
+A team member shared a real-life experience of a family member forgetting medication, making the problem more relatable.
+
+Tasks:
+Daniel & Maloba - UI/UX and front-end design
+Daniella, Megan & Medie - backend architecture
+D-Day - project coordination and documentation
