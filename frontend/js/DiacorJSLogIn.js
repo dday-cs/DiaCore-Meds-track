@@ -38,7 +38,7 @@ createUserWithEmailAndPassword(auth, email, password)
     // Signed up 
     const user = userCredential.user;
     console.log(user.email)
-    window.location.href="login.html"
+    window.location.href="signup.html"
 
     // replace the ref with the actual name of the log in html file 
   })
