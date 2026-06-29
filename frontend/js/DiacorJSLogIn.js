@@ -38,18 +38,39 @@ createUserWithEmailAndPassword(auth, email, password)
     // Signed up 
     const user = userCredential.user;
     console.log(user.email)
-    window.location.href="signup.html"
+    window.location.href="login.html"
 
     // replace the ref with the actual name of the log in html file 
   })
   .catch((error) => {
-    const errorCode = error.code;
-    const errorMessage = error.message;
-    // ..
-  });
+    //const errorCode = error.code;
+    //const errorMessage = error.message;
+    console.log(error.message);
+    alert(error.message);
+    if (error.code === "auth/email-already-in-use") {
+        alert("An account with this email already exists. Please log in instead.");
+    } else if (error.code === "auth/weak-password") {
+        alert("Password must be at least 6 characters.");
+    } else if (error.code === "auth/invalid-email") {
+        alert("Please enter a valid email address.");
+    } else {
+        alert(error.message);
+    }
+});
+
+  if (!email || !password) {
+    alert("Please fill in all fields");
+    return;
+}
+if (password.length < 6) {
+    alert("Password must be at least 6 characters");
+    return;
+}
 
 })
 }
+
+
 
 // log in existing user
 // please change the name when coding html
