@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+   <div class="Dashboard">
+        <header class="dashboardHeader">
+                <div>
+                    <h2>Hello</h2>
+                    <h1>NameOfUser</h1>
+                    <p id="currentDate"></p>
+                </div>
+                <button class="notificationsBTN">
+                    <i class="fa-regular fa-bell"></i>
+                </button>
+        </header>
+        <main class="content">
+            <div class="box">
+                <i class="fa-solid fa-droplet"></i>
+                Blood Glucose
+                <div class="glucoseBTNS">
+                        <button type="button" class="LOGbTN" onclick="window.location.href='glucoseLog.html'">
+                            <i class="fa-regular fa-plus"></i>
+                            Log Glucose
+                        </button>
+                    <button class="historyBTN">Glucose History</button>
+                </div>
+            </div>
+           <div class="box">
+                <div class="medsBox">
+                    <i class="fa-solid fa-pills"></i>
+                        Today's Medication
+                        <button type="button" class="viewBTN">
+                            View all 
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                </div>
+                <hr>
+            </div>
+            <div class="box">
+                <div class="reminderBox">
+                    <i class="fa-regular fa-clock"></i>
+                    Next Reminder
+                    <button type="button" class="view">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </main>
+   </div>
+        <nav class="bottomNav">
+            <button class="navItem active">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </button>
+            <button class="navItem">
+                <i class="fa-solid fa-bell"></i>
+                <span>Reminders</span>
+            </button>
+            <button class="addBTN">
+                <i class="fa=fa-regular fa-plus""></i>
+            </button>
+            <button class="navItem">
+                <i class="fa-solid fa-calendar"></i>
+                <span>Calendar</span>
+            </button>
+            <button class="navItem">
+                <i class="fa-regular fa-user"></i>
+                <span>Profile</span>
+            </button>
+        </nav>
+   <script src="dashboard.js"></script>
+</body>
+</html>

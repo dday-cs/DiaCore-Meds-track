@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #F5F1ED;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.Dashboard{
+    width: 100%;
+    min-height: 100vh;
+}
+.dashboardHeader{
+    background: #2E9092;
+    color: #F5F1ED;
+    padding: 60px 24px 90px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.dashboardHeader button{
+    background: none;
+    border: none;
+    color: #F5F1ED;
+    font-size: larger;
+    cursor: pointer;
+}
+.content{
+    background: #F5F1ED;
+    margin-top: -45px;
+    border-top-left-radius: 35px;
+    border-top-right-radius: 35px;
+    padding: 25px;
+    min-height: 100vh;
+}
+.box{
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+.box i{
+    color: #2E9092;
+    background: #BBE6E4;
+    padding: 10px;
+    border-radius: 50%;
+}
+.glucoseBTNS{
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+.glucoseBTNS button{
+    flex: 1;
+    padding: 15px;
+    border-radius: 10px;
+    border-width: 2px;
+    border: 1px solid #9ED9DB;
+    color: #2E9092;
+    font-size: large;
+}
+.glucoseBTNS i{
+    background:  none;
+}
+.glucoseBTNS button:hover{
+    background: #0D98A5;
+    color: #F5F1ED;
+}
+.medsBox{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.viewBTN{
+    background: none;
+    color: #2E9092;
+    border: none;
+    margin-left: auto;
+    cursor: pointer;
+}
+.viewBTN i{
+    background: none;
+}
+hr{
+    border-top: 1px solid #E5E7EB;
+    margin: 15px 0 20px;
+}
+.reminderBox{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.view{
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: auto;
+}
+.view i{
+    background: none;
+}
+.bottomNav{
+    position: fixed;
+    bottom: 0;
+
+    width: 100%;
+    height: 75px;
+
+    background-color:white;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.navItem{
+    background: none;
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    color: grey;
+    gap: 5px;
+    cursor: pointer;
+}
+.navItem i{
+    font-size: large;
+}
+.navItem span{
+    font-size: 15px;
+}
+.navItem.active {
+    color: #2E9092;
+}
+.addBTN{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background: #02B9D4;
+    color: white;
+    margin-top: -80px;
+    cursor: pointer;
+}
+.addBTN i{
+    font-size: xx-large;
+}
