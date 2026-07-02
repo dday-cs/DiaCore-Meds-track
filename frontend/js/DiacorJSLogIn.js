@@ -68,29 +68,46 @@ if (password.length < 6) {
 }
 
 })
-}
 
+  //Google GoogleAuthProvider Sign Up section
+  const provider = new GoogleAuthProvider();
+  let gbtn = document.getElementById("googleBtn");
+  if (gbtn) {
+      gbtn.addEventListener("click", () => {
+          signInWithPopup(auth, provider)
+              .then((result) => {
+                  const user = result.user;
+                  console.log(user.email);
+                  window.location.href = "About.html";
+              })
+              .catch((error) => {
+                  console.log(error.message);
+              });
+      });
+  }
+}
 
 
 // log in existing user
 // please change the name when coding html
 
 let lbtn = document.getElementById("btn2");
- if (lbtn){
-lbtn.addEventListener("click",()=>{
+ if (lbtn)
+{
+  lbtn.addEventListener("click",()=>{
 
- let email = document.getElementById("LogInEmail").value;
-let password= document.getElementById("LPassword").value
+  let email = document.getElementById("LogInEmail").value;
+  let password= document.getElementById("LPassword").value
 
-signInWithEmailAndPassword(auth, email, password)
-  .then((userCredential) => {
-    // Signed in  
-    const user = userCredential.user;
-    console.log(user.email)
-    alert("Log in Successfull")
-    window.location.href ="../dashboard.html"
+  signInWithEmailAndPassword(auth, email, password)
+    .then((userCredential) => {
+      // Signed in  
+      const user = userCredential.user;
+      console.log(user.email)
+      alert("Log in Successfull")
+      window.location.href ="../dashboard.html"
 
-// change this ref to the home screen after loading 
+  // change this ref to the home screen after loading 
 
   })
   .catch((error) => {
@@ -99,25 +116,25 @@ signInWithEmailAndPassword(auth, email, password)
     console.log(errorMessage)
   });
 
-})
-}  
+  })
 
-//Google GoogleAuthProvider login section
+  //Google GoogleAuthProvider login section
 
-const provider = new GoogleAuthProvider();
-let gbtn = document.getElementById("googleBtn");
-if (gbtn) {
-    gbtn.addEventListener("click", () => {
-        signInWithPopup(auth, provider)
-            .then((result) => {
-                const user = result.user;
-                console.log(user.email);
-                window.location.href = "dashboard.html";
-            })
-            .catch((error) => {
-                console.log(error.message);
-            });
-    });
+  const provider = new GoogleAuthProvider();
+  let gbtn = document.getElementById("googleBtn");
+  if (gbtn) {
+      gbtn.addEventListener("click", () => {
+          signInWithPopup(auth, provider)
+              .then((result) => {
+                  const user = result.user;
+                  console.log(user.email);
+                  window.location.href = "dashboard.html";
+              })
+              .catch((error) => {
+                  console.log(error.message);
+              });
+      });
+  }
 }
  
 
