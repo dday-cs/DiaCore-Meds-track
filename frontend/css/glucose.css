@@ -8,3 +8,55 @@ body{
     font-family: Arial, Helvetica, sans-serif;
 }
 
+#saveReading{
+    background: #2E9092;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+#saveReading:hover{
+    background: #1F5E5F;
+}
+
+#saveReading:active{
+    background: #1F5E5F;
+    transform: scale(0.98);
+}
+
+.bottomNav{
+    position: fixed;
+    bottom: 0;
+
+    width: 100%;
+    height: 75px;
+
+    background-color:white;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.navItem{
+    background: none;
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    color: grey;
+    gap: 5px;
+    cursor: pointer;
+}
+.navItem i{
+    font-size: large;
+}
+.navItem span{
+    font-size: 15px;
+}
+.navItem.active {
+    color: #2E9092;
+}
