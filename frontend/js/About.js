@@ -121,16 +121,3 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     
 });
-
-document.getElementById("continueBtn").addEventListener("click", () => {
-    const name = document.getElementById("profile-name").value.trim();
-
-    if (name === "") {
-        alert("Please enter your name.");
-        return;
-    }
-
-    localStorage.setItem("userName", name);
-
-    window.location.href = "dashboard.html";
-});
