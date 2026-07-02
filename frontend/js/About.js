@@ -124,7 +124,7 @@ document.addEventListener("DOMContentLoaded", () => {
         console.log("Profile saved:", userProfile);
 
         // Redirect to dashboard
-        // window.location.href = "dashboard.html";
+        window.location.href = "../dashboard.html";
     });
 
     // ===== Enter key support =====
