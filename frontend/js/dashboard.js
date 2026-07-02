@@ -9,6 +9,7 @@ document.addEventListener("DOMContentLoaded", function() {
         year: "numeric"
     });
 
-    
+
 
 });
+

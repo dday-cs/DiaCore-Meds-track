@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const otherContainer = document.getElementById("other-diabetes-container");
     const otherSelect = document.getElementById("profile-other-diabetes");
     const otherSpecify = document.getElementById("profile-other-specify");
-    const ageInput = document.getElementById("profile-age");
+    
 
     let selectedType = "";
 
@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
         e.preventDefault();
 
         const name = nameInput.value.trim();
-        const age = ageInput.value.trim();
+        
 
         // Validate name
         if (name === "") {
@@ -97,25 +97,11 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         }
 
-        // Validate age
-        if (age === "") {
-            alert("Please enter your age.");
-            ageInput.focus();
-            return;
-        }
-
-        if (isNaN(age) || parseInt(age) < 1 || parseInt(age) > 120) {
-            alert("Please enter a valid age (1-120).");
-            ageInput.focus();
-            return;
-        }
-
         // Save profile data
         const userProfile = {
             name: name,
             diabetesType: diabetesDisplay,
             diabetesCode: selectedType,
-            age: age
         };
 
         localStorage.setItem("userProfile", JSON.stringify(userProfile));
@@ -124,7 +110,7 @@ document.addEventListener("DOMContentLoaded", () => {
         console.log("Profile saved:", userProfile);
 
         // Redirect to dashboard
-        window.location.href = "../dashboard.html";
+        window.location.href = "dashboard.html";
     });
 
     // ===== Enter key support =====
@@ -133,16 +119,18 @@ document.addEventListener("DOMContentLoaded", () => {
             diabetesCards[0].click();
         }
     });
+    
+});
 
-    ageInput.addEventListener("keydown", (e) => {
-        if (e.key === "Enter") {
-            profileBtn.click();
-        }
-    });
+document.getElementById("continueBtn").addEventListener("click", () => {
+    const name = document.getElementById("profile-name").value.trim();
 
-    otherSpecify.addEventListener("keydown", (e) => {
-        if (e.key === "Enter") {
-            ageInput.focus();
-        }
-    });
+    if (name === "") {
+        alert("Please enter your name.");
+        return;
+    }
+
+    localStorage.setItem("userName", name);
+
+    window.location.href = "dashboard.html";
 });
