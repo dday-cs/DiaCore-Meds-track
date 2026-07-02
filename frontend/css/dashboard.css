@@ -20,6 +20,7 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    margin-bottom: 20px;
 }
 .dashboardHeader button{
     background: none;
@@ -28,6 +29,19 @@ body{
     font-size: larger;
     cursor: pointer;
 }
+
+.dashboardHeader span
+{
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.dashboardHeader h2
+{
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
 .content{
     background: #F5F1ED;
     margin-top: -45px;
