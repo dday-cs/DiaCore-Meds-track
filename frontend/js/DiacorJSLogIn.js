@@ -38,7 +38,7 @@ createUserWithEmailAndPassword(auth, email, password)
     // Signed up 
     const user = userCredential.user;
     console.log(user.email)
-    window.location.href="../About.html"
+    window.location.href="About.html"
 
     // replace the ref with the actual name of the log in html file 
   })
@@ -105,7 +105,7 @@ let lbtn = document.getElementById("btn2");
       const user = userCredential.user;
       console.log(user.email)
       alert("Log in Successfull")
-      window.location.href ="../dashboard.html"
+      window.location.href ="dashboard.html"
 
   // change this ref to the home screen after loading 
 
