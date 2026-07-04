@@ -1,5 +1,5 @@
 //entity class
-package com.diacore.meds.entity;
+package com.diacore.meds.reminder.Reminder;
 
 import jakarta.persistence.*;
 import lombok.Data;
