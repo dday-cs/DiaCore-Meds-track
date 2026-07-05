@@ -105,7 +105,7 @@ let lbtn = document.getElementById("btn2");
       const user = userCredential.user;
       console.log(user.email)
       alert("Log in Successfull")
-      window.location.href ="../dashboard.html"
+      window.location.href ="dashboard.html"
 
   // change this ref to the home screen after loading 
 
