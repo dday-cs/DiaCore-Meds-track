@@ -60,3 +60,262 @@ body{
 .navItem.active {
     color: #2E9092;
 }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f7f9fa;
+      color: #1d1d1d;
+      min-height: 100vh;
+      padding-bottom: 100px;
+    }
+
+    .app-container {
+      width: 100%;
+      max-width: 480px;
+      min-height: 100vh;
+      margin: 0 auto;
+      background-color: white;
+      padding: 22px 22px 120px;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      margin-bottom: 70px;
+    }
+
+    .back-button {
+      position: absolute;
+      left: 0;
+      border: none;
+      background: none;
+      font-size: 27px;
+      cursor: pointer;
+      color: #222;
+    }
+
+    .header h1 {
+      font-size: 25px;
+      font-weight: 700;
+    }
+
+    /* Form */
+    .form-group {
+      margin-bottom: 34px;
+    }
+
+    .form-group label,
+    .section-title {
+      display: block;
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .input-box {
+      width: 100%;
+      height: 68px;
+      border: 1px solid #e1e4e7;
+      border-radius: 8px;
+      padding: 0 18px;
+      font-size: 18px;
+      outline: none;
+      background-color: white;
+    }
+
+    .date-time-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      position: relative;
+    }
+
+    .date-time-box input {
+      border: none;
+      outline: none;
+      font-size: 18px;
+      width: 100%;
+      color: #333;
+      background: transparent;
+    }
+
+    .calendar-icon {
+      font-size: 24px;
+      color: #666;
+    }
+
+    /* Glucose input */
+    .glucose-input-wrapper {
+      display: flex;
+      align-items: center;
+      border: 1px solid #e1e4e7;
+      border-radius: 8px;
+      height: 120px;
+      padding: 0 25px;
+    }
+
+    .glucose-input-wrapper input {
+      width: 130px;
+      border: none;
+      outline: none;
+      font-size: 64px;
+      font-weight: 500;
+      color: #111;
+    }
+
+    .unit {
+      font-size: 20px;
+      color: #555;
+      margin-top: 22px;
+    }
+
+    /* Feeling buttons */
+    .feeling-options {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .feeling-option {
+      border: none;
+      background: none;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      color: #333;
+      font-size: 16px;
+      font-weight: 600;
+      min-width: 65px;
+    }
+
+    .emoji-circle {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background-color: #e9ecef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      transition: 0.2s;
+    }
+
+    .feeling-option.active {
+      color: #0095a8;
+    }
+
+    .feeling-option.active .emoji-circle {
+      background-color: #0095a8;
+      color: white;
+      box-shadow: 0 4px 10px rgba(0, 149, 168, 0.25);
+    }
+
+    /* Notes */
+    textarea {
+      width: 100%;
+      height: 155px;
+      resize: none;
+      border: 1px solid #e1e4e7;
+      border-radius: 8px;
+      padding: 18px;
+      font-size: 17px;
+      outline: none;
+    }
+
+    textarea::placeholder {
+      color: #b2b2b2;
+    }
+
+    /* Save button */
+    .save-button {
+      width: 100%;
+      height: 62px;
+      border: none;
+      border-radius: 10px;
+      background-color: #0095a8;
+      color: white;
+      font-size: 20px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 8px;
+      box-shadow: 0 3px 8px rgba(0, 149, 168, 0.2);
+    }
+
+    .save-button:hover {
+      background-color: #007e8d;
+    }
+
+    /* Bottom navigation */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 88px;
+      background-color: white;
+      border-top: 1px solid #eeeeee;
+      display: flex;
+      justify-content: center;
+      z-index: 10;
+    }
+
+    .nav-content {
+      width: 100%;
+      max-width: 480px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    .nav-item {
+      text-decoration: none;
+      color: #777;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .nav-item i {
+      font-size: 25px;
+    }
+
+    .nav-item.active {
+      color: #0095a8;
+    }
+
+    @media (max-width: 400px) {
+      .app-container {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .header {
+        margin-bottom: 50px;
+      }
+
+      .glucose-input-wrapper input {
+        font-size: 55px;
+      }
+
+      .feeling-option {
+        font-size: 14px;
+      }
+
+      .emoji-circle {
+        width: 52px;
+        height: 52px;
+        font-size: 26px;
+      }
