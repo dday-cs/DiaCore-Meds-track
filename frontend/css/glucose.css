@@ -209,16 +209,13 @@ body{
       font-size: 30px;
       transition: 0.2s;
     }
+    .emoji-circle:hover{
+    background: #1F5E5F;
+}
 
-    .feeling-option.active {
-      color: #0095a8;
-    }
+   
 
-    .feeling-option.active .emoji-circle {
-      background-color: #0095a8;
-      color: white;
-      box-shadow: 0 4px 10px rgba(0, 149, 168, 0.25);
-    }
+   
 
     /* Notes */
     textarea {
@@ -236,86 +233,6 @@ body{
       color: #b2b2b2;
     }
 
-    /* Save button */
-    .save-button {
-      width: 100%;
-      height: 62px;
-      border: none;
-      border-radius: 10px;
-      background-color: #0095a8;
-      color: white;
-      font-size: 20px;
-      font-weight: 700;
-      cursor: pointer;
-      margin-top: 8px;
-      box-shadow: 0 3px 8px rgba(0, 149, 168, 0.2);
-    }
-
-    .save-button:hover {
-      background-color: #007e8d;
-    }
-
-    /* Bottom navigation */
-    .bottom-nav {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 88px;
-      background-color: white;
-      border-top: 1px solid #eeeeee;
-      display: flex;
-      justify-content: center;
-      z-index: 10;
-    }
-
-    .nav-content {
-      width: 100%;
-      max-width: 480px;
-      display: flex;
-      justify-content: space-around;
-      align-items: center;
-    }
-
-    .nav-item {
-      text-decoration: none;
-      color: #777;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 7px;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .nav-item i {
-      font-size: 25px;
-    }
-
-    .nav-item.active {
-      color: #0095a8;
-    }
-
-    @media (max-width: 400px) {
-      .app-container {
-        padding-left: 16px;
-        padding-right: 16px;
-      }
-
-      .header {
-        margin-bottom: 50px;
-      }
-
-      .glucose-input-wrapper input {
-        font-size: 55px;
-      }
-
-      .feeling-option {
-        font-size: 14px;
-      }
-
-      .emoji-circle {
-        width: 52px;
-        height: 52px;
-        font-size: 26px;
-      }
+  
+    
+    
