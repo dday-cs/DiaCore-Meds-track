@@ -106,9 +106,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         localStorage.setItem("userProfile", JSON.stringify(userProfile));
 
-        alert("Profile complete! Welcome " + name + "!");
-        console.log("Profile saved:", userProfile);
-
         // Redirect to dashboard
         window.location.href = "dashboard.html";
     });
