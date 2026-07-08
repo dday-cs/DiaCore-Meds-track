@@ -56,7 +56,7 @@ if(sbtn){
       .catch((error) => {
         console.log(error.message);
         if (error.code === "auth/email-already-in-use") {
-          alert("An account with this email already exists. Please log in instead.");
+          window.location.href = "About.html";
         } else if (error.code === "auth/weak-password") {
           alert("Password must be at least 6 characters.");
         } else if (error.code === "auth/invalid-email") {
