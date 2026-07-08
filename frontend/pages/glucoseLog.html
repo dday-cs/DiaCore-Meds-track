@@ -8,78 +8,120 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-    <div class="container">
-        <header class="log">
-            <i class="fa-solid fa-chevron-left"></i>
-            <h2>Log Glucose</h2>
-        </header>
+    
         
         
-    <form id="glucoseForm">
+      <main class="page-container">
 
-      <div class="form-group">
-        <label for="date">Date & Time</label>
+        <section class="glucose-card">
 
-        <div class="input-box date-time-box">
-          <input type="datetime-local" id="date" name="date" required />
-          <i class="fa-regular fa-calendar calendar-icon"></i>
-        </div>
-      </div>
+            <div class="card-heading">
+                <div>
+                    <p class="small-title">HEALTH TRACKER</p>
+                    <h1>Log Glucose</h1>
+                    <p class="subtitle">Record your glucose reading and how you are feeling.</p>
+                </div>
 
-      <div class="form-group">
-        <label for="glucose">Glucose Level</label>
-
-        <div class="glucose-input-wrapper">
-          <input
-            type="number"
-            id="glucose"
-            name="glucose"
-            step="0.1"
-            min="0"
-            placeholder="0.0"
-            required
-          />
-          <span class="unit">mmol/L</span>
-        </div>
-      </div>
-
-      <div class="form-group">
-        <p class="section-title">How do you feel?</p>
-
-        <div class="feeling-options">
-
-          <button type="button" class="feeling-option" data-feeling="Great">
-            <span class="emoji-circle">☺️</span>
-            <span>Great</span>
-          </button>
-
-          <button type="button" class="feeling-option" data-feeling="Good">
-            <span class="emoji-circle">☺️</span>
-            <span>Good</span>
-          </button>
-
-          <button type="button" class="feeling-option" data-feeling="Okay">
-            <span class="emoji-circle">🙂</span>
-            <span>Okay</span>
-          </button>
-
-          <button type="button" class="feeling-option" data-feeling="Bad">
-            <span class="emoji-circle">☹️</span>
-            <span>Bad</span>
-          </button>
-
-        </div>
-
-        <input type="hidden" id="feeling" name="feeling" value="" />
-      </div>
-          
-            <!--Notes area-->
-<div class = "notes-area">
-    <i class = "far fa-pen-to-square"></i>
-            <label for="notes">Notes (Optional)</label>
-            <input type="text" placeholder="Add a note...">
+                <div class="heading-icon">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
             </div>
-        </form>
+
+            <form id="glucoseForm">
+
+                <div class="form-group">
+                    <label for="dateTime">
+                        <i class="fa-regular fa-calendar"></i>
+                        Date and time
+                    </label>
+
+                    
+                    <input type="datetime-local" id="dateTime" name="dateTime" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="glucoseLevel">
+                        <i class="fa-solid fa-droplet"></i>
+                        Glucose level
+                    </label>
+
+                    <div class="glucose-input">
+                        <input type="number"
+                               id="glucoseLevel"
+                               name="glucoseLevel"
+                               placeholder="0.0"
+                               step="0.1"
+                               min="0"
+                               required>
+
+                        <span>mmol/L</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="feeling-label">
+                        <i class="fa-regular fa-face-smile"></i>
+                        How do you feel?
+                    </label>
+
+                    <div class="feeling-options">
+
+                        <label class="feeling-option">
+                            <input type="radio" name="feeling" value="Great" required>
+                            <span class="face-icon great-face">
+                                <i class="fa-regular fa-face-smile"></i>
+                            </span>
+                            <span>Great</span>
+                        </label>
+
+                        <label class="feeling-option">
+                            <input type="radio" name="feeling" value="Good">
+                            <span class="face-icon good-face">
+                                <i class="fa-regular fa-face-smile"></i>
+                            </span>
+                            <span>Good</span>
+                        </label>
+
+                        <label class="feeling-option">
+                            <input type="radio" name="feeling" value="Okay">
+                            <span class="face-icon okay-face">
+                                <i class="fa-regular fa-face-meh"></i>
+                            </span>
+                            <span>Okay</span>
+                        </label>
+
+                        <label class="feeling-option">
+                            <input type="radio" name="feeling" value="Bad">
+                            <span class="face-icon bad-face">
+                                <i class="fa-regular fa-face-frown"></i>
+                            </span>
+                            <span>Bad</span>
+                        </label>
+
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">
+                        <i class="fa-regular fa-note-sticky"></i>
+                        Notes <span>(optional)</span>
+                    </label>
+
+                    <textarea id="notes"
+                              name="notes"
+                              placeholder="Add any notes about meals, medication, or symptoms..."></textarea>
+                </div>
+
+                <button type="submit" class="save-button">
+                    <i class="fa-solid fa-check"></i>
+                    Save Reading
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
         <button type="submit" id = "saveReading">Save Reading</button>
     </div>
     <nav class="bottomNav">

@@ -1,238 +1,240 @@
-*{
+* {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-}
-body{
-    background: #F5F1ED;
-    font-family: Arial, Helvetica, sans-serif;
 }
 
-#saveReading{
-    background: #2E9092;
-    color: white;
-    padding: 15px;
-    border-radius: 10px;
-    border: none;
-    cursor: pointer;
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f8;
+    color: #24323d;
 }
 
-#saveReading:hover{
-    background: #1F5E5F;
+.page-container {
+    min-height: 100vh;
+    padding: 45px 20px 110px;
+    display: flex;
+    justify-content: center;
 }
 
-#saveReading:active{
-    background: #1F5E5F;
-    transform: scale(0.98);
-}
-
-.bottomNav{
-    position: fixed;
-    bottom: 0;
-
+.glucose-card {
     width: 100%;
-    height: 75px;
+    max-width: 680px;
+    background-color: white;
+    border-radius: 18px;
+    padding: 34px;
+    box-shadow: 0 8px 30px rgba(30, 70, 80, 0.12);
+}
 
-    background-color:white;
-
+.card-heading {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e5ebed;
+    margin-bottom: 28px;
 }
-.navItem{
-    background: none;
-    border: none;
 
+.small-title {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #6f8a91;
+    margin-bottom: 7px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 7px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #71818a;
+}
+
+.heading-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #e5f3f3;
+    color: #167b82;
     display: flex;
-    flex-direction: column;
+    justify-content: center;
     align-items: center;
+    font-size: 22px;
+}
 
-    color: grey;
-    gap: 5px;
-    cursor: pointer;
+.form-group {
+    margin-bottom: 25px;
 }
-.navItem i{
-    font-size: large;
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #33454d;
 }
-.navItem span{
+
+label i {
+    color: #167b82;
+    margin-right: 7px;
+}
+
+label span {
+    font-weight: normal;
+    color: #839097;
+}
+
+input[type="datetime-local"],
+textarea {
+    width: 100%;
+    border: 1px solid #d7e0e3;
+    border-radius: 10px;
+    padding: 13px 14px;
     font-size: 15px;
+    color: #33454d;
+    background-color: #fbfcfc;
 }
-.navItem.active {
-    color: #2E9092;
+
+input[type="datetime-local"]:focus,
+textarea:focus,
+.glucose-input:focus-within {
+    outline: none;
+    border-color: #167b82;
+    box-shadow: 0 0 0 3px rgba(22, 123, 130, 0.12);
 }
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: Arial, Helvetica, sans-serif;
+
+.glucose-input {
+    display: flex;
+    align-items: center;
+    border: 1px solid #d7e0e3;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #fbfcfc;
+}
+
+.glucose-input input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 14px;
+    font-size: 28px;
+    color: #24323d;
+    background: transparent;
+}
+
+.glucose-input span {
+    padding-right: 16px;
+    font-size: 14px;
+    color: #71818a;
+}
+
+.feeling-options {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.feeling-option {
+    cursor: pointer;
+    text-align: center;
+    border: 1px solid #dce5e7;
+    border-radius: 12px;
+    padding: 15px 8px;
+    transition: 0.2s;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.feeling-option input {
+    display: none;
+}
+
+.face-icon {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 8px;
+    color: #66777e;
+}
+
+
+.great-face {
+    color: #167b82;
+}
+
+.good-face {
+    color: #3e8d91;
+}
+
+.okay-face {
+    color: #8c7b5d;
+}
+
+.bad-face {
+    color: #9a5d5d;
+}
+
+.feeling-option:hover {
+    border-color: #167b82;
+    background-color: #f1f8f8;
+}
+
+.feeling-option input:checked + .face-icon {
+    color: #167b82;
+    transform: scale(1.12);
+}
+
+.feeling-option:has(input:checked) {
+    border: 2px solid #167b82;
+    background-color: #eaf6f6;
+    color: #167b82;
+    font-weight: bold;
+}
+
+textarea {
+    min-height: 105px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+.save-button {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #167b82;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.save-button:hover {
+    background-color: #0f666c;
+    transform: translateY(-1px);
+}
+
+.save-button i {
+    margin-right: 8px;
+}
+
+@media (max-width: 600px) {
+    .glucose-card {
+        padding: 24px 20px;
     }
 
-    body {
-      background-color: #f7f9fa;
-      color: #1d1d1d;
-      min-height: 100vh;
-      padding-bottom: 100px;
-    }
-
-    .app-container {
-      width: 100%;
-      max-width: 480px;
-      min-height: 100vh;
-      margin: 0 auto;
-      background-color: white;
-      padding: 22px 22px 120px;
-    }
-
-    /* Header */
-    .header {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      margin-bottom: 70px;
-    }
-
-    .back-button {
-      position: absolute;
-      left: 0;
-      border: none;
-      background: none;
-      font-size: 27px;
-      cursor: pointer;
-      color: #222;
-    }
-
-    .header h1 {
-      font-size: 25px;
-      font-weight: 700;
-    }
-
-    /* Form */
-    .form-group {
-      margin-bottom: 34px;
-    }
-
-    .form-group label,
-    .section-title {
-      display: block;
-      font-size: 18px;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-
-    .input-box {
-      width: 100%;
-      height: 68px;
-      border: 1px solid #e1e4e7;
-      border-radius: 8px;
-      padding: 0 18px;
-      font-size: 18px;
-      outline: none;
-      background-color: white;
-    }
-
-    .date-time-box {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      position: relative;
-    }
-
-    .date-time-box input {
-      border: none;
-      outline: none;
-      font-size: 18px;
-      width: 100%;
-      color: #333;
-      background: transparent;
-    }
-
-    .calendar-icon {
-      font-size: 24px;
-      color: #666;
-    }
-
-    /* Glucose input */
-    .glucose-input-wrapper {
-      display: flex;
-      align-items: center;
-      border: 1px solid #e1e4e7;
-      border-radius: 8px;
-      height: 120px;
-      padding: 0 25px;
-    }
-
-    .glucose-input-wrapper input {
-      width: 130px;
-      border: none;
-      outline: none;
-      font-size: 64px;
-      font-weight: 500;
-      color: #111;
-    }
-
-    .unit {
-      font-size: 20px;
-      color: #555;
-      margin-top: 22px;
-    }
-
-    /* Feeling buttons */
     .feeling-options {
-      display: flex;
-      justify-content: space-between;
-      gap: 8px;
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .feeling-option {
-      border: none;
-      background: none;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-      color: #333;
-      font-size: 16px;
-      font-weight: 600;
-      min-width: 65px;
+    .card-heading {
+        align-items: flex-start;
     }
 
-    .emoji-circle {
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      background-color: #e9ecef;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 30px;
-      transition: 0.2s;
+    h1 {
+        font-size: 24px;
     }
-    .emoji-circle:hover{
-    background: #1F5E5F;
 }
-
-   
-
-   
-
-    /* Notes */
-    textarea {
-      width: 100%;
-      height: 155px;
-      resize: none;
-      border: 1px solid #e1e4e7;
-      border-radius: 8px;
-      padding: 18px;
-      font-size: 17px;
-      outline: none;
-    }
-
-    textarea::placeholder {
-      color: #b2b2b2;
-    }
-
-  
-    
-    
