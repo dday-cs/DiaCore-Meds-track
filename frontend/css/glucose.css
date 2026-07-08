@@ -238,3 +238,37 @@ textarea {
         font-size: 24px;
     }
 }
+.bottomNav{
+    position: fixed;
+    bottom: 0;
+
+    width: 100%;
+    height: 75px;
+
+    background-color:white;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.navItem{
+    background: none;
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    color: grey;
+    gap: 5px;
+    cursor: pointer;
+}
+.navItem i{
+    font-size: large;
+}
+.navItem span{
+    font-size: 15px;
+}
+.navItem.active {
+    color: #2E9092;
+}
