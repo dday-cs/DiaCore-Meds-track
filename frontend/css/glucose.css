@@ -288,6 +288,8 @@ textarea {
 
 .modal-overlay.show {
     display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .dashboard-modal {
@@ -298,6 +300,7 @@ textarea {
     padding: 30px;
     text-align: center;
     box-shadow: 0 15px 40px rgba(20, 35, 40, 0.22);
+    position: relative;
 }
 
 .modal-icon {
