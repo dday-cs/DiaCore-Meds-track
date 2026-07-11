@@ -1,4 +1,4 @@
-package com.diacore.meds.profile;
+package com.diacore.meds.profile.entity;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -18,7 +18,7 @@ public class ProfileController {
     }
 
     @PostMapping
-    public ResponseEntity<?> createProfile(@RequestBody com.diacore.meds.profile.ProfileRequest request) {
+    public ResponseEntity<?> createProfile(@RequestBody ProfileRequest request) {
         try {
             Profile created = profileService.createProfile(
                     request.getId(),

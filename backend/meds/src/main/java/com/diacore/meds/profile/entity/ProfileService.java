@@ -1,4 +1,4 @@
-package com.diacore.meds.profile;
+package com.diacore.meds.profile.entity;
 
 
 
