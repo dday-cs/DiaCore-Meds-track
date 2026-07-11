@@ -1,4 +1,4 @@
-package com.diacore.meds.profile.entity;
+package com.diacore.meds.profile.repository;
 
 import com.diacore.meds.profile.entity.Profile;
 import org.springframework.data.jpa.repository.JpaRepository;

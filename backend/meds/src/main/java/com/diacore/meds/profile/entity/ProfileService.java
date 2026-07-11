@@ -1,7 +1,6 @@
 package com.diacore.meds.profile.entity;
 
-
-
+import com.diacore.meds.profile.repository.ProfileRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
