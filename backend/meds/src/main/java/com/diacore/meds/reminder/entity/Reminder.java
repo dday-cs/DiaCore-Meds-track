@@ -28,8 +28,9 @@ public class Reminder {
     @Column(nullable = false)
     private String message;
 
-    @Column(length = 20)
-    private String status = "PENDING";
+    @Enumerated(EnumType.STRING)
+    @Column(name = "type", length = 30, nullable = false)
+    private ReminderStatus status;
 
     @CreationTimestamp
     @Column(name = "created_at", updatable = false)
