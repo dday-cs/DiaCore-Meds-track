@@ -1,6 +1,7 @@
 //entity class
 package com.diacore.meds.reminder.entity;
 
+import com.diacore.meds.reminder.status.ReminderStatus;
 import jakarta.persistence.*;
 import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;

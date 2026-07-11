@@ -1,4 +1,4 @@
-package com.diacore.meds.reminder.entity;
+package com.diacore.meds.reminder.status;
 
 public enum ReminderStatus {
     PENDING,

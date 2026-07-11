@@ -1,6 +1,7 @@
-package com.diacore.meds.reminder.entity;
+package com.diacore.meds.reminder.control;
 
 import com.diacore.meds.entity.Reminder;
+import com.diacore.meds.reminder.service.ReminderService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
