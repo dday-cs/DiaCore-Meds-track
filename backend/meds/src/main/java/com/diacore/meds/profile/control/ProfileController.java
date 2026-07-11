@@ -1,5 +1,7 @@
-package com.diacore.meds.profile.entity;
+package com.diacore.meds.profile.control;
 import com.diacore.meds.profile.Service.ProfileService;
+import com.diacore.meds.profile.entity.Profile;
+import com.diacore.meds.profile.request.ProfileRequest;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -18,11 +20,12 @@ public class ProfileController {
         this.profileService = profileService;
     }
 
+
     @PostMapping
     public ResponseEntity<?> createProfile(@RequestBody ProfileRequest request) {
         try {
             Profile created = profileService.createProfile(
-                    request.getId(),
+                    request.getFirebaseUid(),
                     request.getFullname(),
                     request.getCondition(),
                     request.getDiagnosisDate(),
@@ -35,6 +38,5 @@ public class ProfileController {
             return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(e.getMessage());
         }
     }
-    //kkkkkk
 }
 
