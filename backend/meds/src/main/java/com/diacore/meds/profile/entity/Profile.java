@@ -39,7 +39,7 @@ public class Profile {
     @Column(name = "updated_at")
     private LocalDateTime updatedAt;
 
-    public Profile() {}
+    public Profile(String id, String email, String name, Integer condition, LocalDate diagnosisDate) {}
 
     // Getters and setters
     public String getId() { return id; }
