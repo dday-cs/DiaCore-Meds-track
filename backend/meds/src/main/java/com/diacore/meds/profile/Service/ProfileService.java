@@ -1,5 +1,6 @@
-package com.diacore.meds.profile.entity;
+package com.diacore.meds.profile.Service;
 
+import com.diacore.meds.profile.entity.Profile;
 import com.diacore.meds.profile.repository.ProfileRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -18,7 +19,7 @@ public class ProfileService {
     }
 
     // entityuser to Profile
-    public Profile createProfile(String id, String name, String condition, LocalDate diagnosisDate,String email) {
+    public Profile createProfile(String id, String name, String condition, LocalDate diagnosisDate, String email) {
 
         if (id == null || id.isBlank()) {
             throw new IllegalArgumentException("ID must not be empty.");
