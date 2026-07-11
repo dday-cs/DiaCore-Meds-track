@@ -10,7 +10,6 @@ import java.time.LocalDate;
 @Service
 public class ProfileService {
 
-    // might have to remove to verification for the condition type i didn't know the exact data type
     private final ProfileRepository profileRepository;
 
     @Autowired
@@ -18,26 +17,27 @@ public class ProfileService {
         this.profileRepository = profileRepository;
     }
 
-    // entityuser to Profile
-    public Profile createProfile(String id, String name, String condition, LocalDate diagnosisDate, String email) {
+    public Profile createProfile(String firebaseUid, String fullName, String conditionType, LocalDate diagnosisDate, String email) {
 
-        if (id == null || id.isBlank()) {
-            throw new IllegalArgumentException("ID must not be empty.");
+        if (firebaseUid == null || firebaseUid.isBlank()) {
+            throw new IllegalArgumentException("Firebase UID must not be empty.");
         }
 
-        if (name == null || name.isBlank()) {
+        if (fullName == null || fullName.isBlank()) {
             throw new IllegalArgumentException("Name must not be empty.");
         }
 
-        if (condition == null || (!condition.equals("type 1") && !condition.equals("Type 2"))) {
-            throw new IllegalArgumentException("Condition must be 1 or 2, but was: " + condition);
+        if (conditionType == null || (!conditionType.equalsIgnoreCase("type 1") && !conditionType.equalsIgnoreCase("type 2"))) {
+            throw new IllegalArgumentException("Condition must be Type 1 or Type 2, but was: " + conditionType);
         }
 
-        Profile profile = new Profile(id, name, condition, diagnosisDate,email );
-        return profileRepository.save(profile);
+        Profile profile = new Profile();
+        profile.setFirebaseUid(firebaseUid);
+        profile.setFullName(fullName);
+        profile.setConditionType(conditionType);
+        profile.setDiagnosisDate(diagnosisDate);
+        profile.setEmail(email);
 
+        return profileRepository.save(profile);
     }
 }
-
-
-
