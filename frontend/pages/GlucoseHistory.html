@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Glucose Log history</title>
+<link rel="stylesheet" href="../css/GlucoseHistory.css">
+</head>
+<body>
+<div class="page">
+
+  <div class="header-row">
+    <button class="back-btn" onclick="history.back()" aria-label="Go back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+
+    <div class="title-block">
+      <h1>Glucose Log history</h1>
+      <p id="rangeSummary">Loading readings…</p>
+    </div>
+
+    <div class="graph-card">
+      <div class="g-label">7-day trend</div>
+      <div class="g-value" id="latestValue">— <span>mg/dL</span></div>
+      <svg id="sparkline" width="144" height="46" viewBox="0 0 144 46"></svg>
+    </div>
+  </div>
+
+  <div class="log-panel">
+    <div class="log-panel-head">
+      <h2>Recent logs</h2>
+      <span id="countLabel"></span>
+    </div>
+    <ul class="log-list" id="logList" role="list"></ul>
+    <div class="load-more-wrap">
+      <button class="load-more-btn" id="loadMoreBtn" onclick="loadMore()">Load 5 more</button>
+    </div>
+  </div>
+
+</div>
+
+
+</body>
+</html>
