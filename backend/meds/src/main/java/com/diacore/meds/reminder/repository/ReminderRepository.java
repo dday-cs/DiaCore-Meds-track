@@ -1,6 +1,6 @@
-package com.diacore.meds.repository;
+package com.diacore.meds.reminder.repository;
 
-import com.diacore.meds.entity.Reminder;
+import com.diacore.meds.reminder.entity.Reminder;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;

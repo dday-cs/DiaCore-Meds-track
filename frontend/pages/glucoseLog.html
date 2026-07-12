@@ -14,6 +14,10 @@
       <main class="page-container">
 
         <section class="glucose-card">
+            <a href="dashboard.html" class="back-button" id="backToDashboard" >
+    <i class="fa-solid fa-arrow-left"></i>
+    <span>Back to Dashboard</span>
+</a>
 
             <div class="card-heading">
                 <div>
@@ -111,7 +115,7 @@
                               name="notes"
                               placeholder="Add any notes about meals, medication, or symptoms..."></textarea>
                 </div>
-
+                
                 <button type="submit" class="save-button">
                     <i class="fa-solid fa-check"></i>
                     Save Reading
@@ -122,7 +126,30 @@
         </section>
 
     </main>
-        
+     <div class="modal-overlay" id="dashboardModal">
+    <div class="dashboard-modal">
+        <div class="modal-icon">
+            <i class="fa-solid fa-arrow-left"></i>
+        </div>
+
+        <h2>Return to dashboard?</h2>
+
+        <p>
+            Your unsaved glucose reading will not be saved.
+            Do you want to continue?
+        </p>
+
+        <div class="modal-buttons">
+            <button type="button" class="cancel-button" id="cancelDashboard">
+                Stay here
+            </button>
+
+            <button type="button" class="confirm-button" id="confirmDashboard">
+                Yes, go back
+            </button>
+        </div>
+    </div>
+</div>   
     <nav class="bottomNav">
             <button class="navItem active">
                 <i class="fa-solid fa-house"></i>

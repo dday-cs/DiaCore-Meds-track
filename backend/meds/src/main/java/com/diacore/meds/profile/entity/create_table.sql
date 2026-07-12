@@ -1,6 +1,5 @@
 CREATE TABLE Dia_User (
-  id VARCHAR(30) PRIMARY KEY,
-  firebase_uid VARCHAR(50) UNIQUE NOT NULL,
+  firebase_uid VARCHAR(50) PRIMARY KEY UNIQUE NOT NULL,
   email VARCHAR(255) UNIQUE NOT NULL,
   full_name VARCHAR(100),
   condition_type VARCHAR(30),

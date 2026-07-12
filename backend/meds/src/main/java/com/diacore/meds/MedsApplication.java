@@ -1,13 +1,13 @@
-package com.diacore.email_validator;
+package com.diacore.meds;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class EmailValidatorApplication {
+public class MedsApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(EmailValidatorApplication.class, args);
+		SpringApplication.run(MedsApplication.class, args);
 	}
 
 }

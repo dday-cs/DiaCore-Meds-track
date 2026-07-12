@@ -1,10 +1,9 @@
 //entity class
-package com.diacore.meds.reminder.Reminder;
+package com.diacore.meds.reminder.entity;
 
+import com.diacore.meds.reminder.status.ReminderStatus;
 import jakarta.persistence.*;
-import lombok.Data;
-import lombok.NoArgsConstructor;
-import lombok.AllArgsConstructor;
+import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
 
@@ -30,8 +29,9 @@ public class Reminder {
     @Column(nullable = false)
     private String message;
 
-    @Column(length = 20)
-    private String status = "PENDING";
+    @Enumerated(EnumType.STRING)
+    @Column(name = "type", length = 30, nullable = false)
+    private ReminderStatus status;
 
     @CreationTimestamp
     @Column(name = "created_at", updatable = false)

@@ -1,8 +1,8 @@
-package com.diacore.meds.service;
+package com.diacore.meds.reminder.service;
 
-import com.diacore.meds.entity.Reminder;
-import com.diacore.meds.repository.ReminderRepository;
-import com.diacore.meds.repository.ProfileRepository;
+
+import com.diacore.meds.reminder.entity.Reminder;
+import com.diacore.meds.reminder.repository.ReminderRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
