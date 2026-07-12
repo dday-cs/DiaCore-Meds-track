@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diacore - Profile</title>
+<link rel="stylesheet" href="css/shared-nav.css">
+<link rel="stylesheet" href="css/page-common.css">
+<link rel="stylesheet" href="../css/profile.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="profile-page">
+  <header class="pageHeader">
+    <button onclick="window.location.href='dashboard.html'"><i class="fa-solid fa-arrow-left"></i></button>
+    <h1>Profile</h1>
+    <button id="editProfileBtn"><i class="fa-regular fa-pen-to-square"></i></button>
+  </header>
+
+  <main class="pageContent">
+    <div class="profilePhotoSection">
+      <div class="profilePhotoWrapper">
+        <div class="profilePhoto" id="profilePhoto">
+          <div class="default-avatar" id="defaultAvatar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+          </div>
+          <img id="profileImage" style="display:none;" alt="Profile Photo">
+          <div class="photoOverlay" id="photoOverlay">
+            <i class="fa-solid fa-camera"></i>
+            <span>Change Photo</span>
+          </div>
+        </div>
+        <input type="file" id="photoInput" accept="image/*" style="display:none;">
+      </div>
+      <h2 id="displayName">User Name</h2>
+      <p id="displayEmail">user@email.com</p>
+    </div>
+
+    <div class="pageSection">
+      <h3>Personal Details</h3>
+      <div class="detail-item"><div class="detail-label"><i class="fa-regular fa-user"></i><span>Full Name</span></div><div class="detail-value" id="detailName">User Name</div></div>
+      <div class="detail-item"><div class="detail-label"><i class="fa-regular fa-envelope"></i><span>Email</span></div><div class="detail-value" id="detailEmail">user@email.com</div></div>
+      <div class="detail-item"><div class="detail-label"><i class="fa-regular fa-calendar"></i><span>Age</span></div><div class="detail-value" id="detailAge">25</div></div>
+      <div class="detail-item"><div class="detail-label"><i class="fa-solid fa-droplet"></i><span>Diabetes Type</span></div><div class="detail-value" id="detailDiabetes">Type 1 Diabetes</div></div>
+      <div class="detail-item"><div class="detail-label"><i class="fa-regular fa-clock"></i><span>Member Since</span></div><div class="detail-value" id="detailMemberSince">January 2025</div></div>
+    </div>
+
+    <div class="pageSection">
+      <h3>Health Stats</h3>
+      <div class="statsGrid">
+        <div class="stat-card"><span class="stat-number" id="glucoseCount">0</span><span class="stat-label">Glucose Logs</span></div>
+        <div class="stat-card"><span class="stat-number" id="medicationCount">0</span><span class="stat-label">Medications</span></div>
+        <div class="stat-card"><span class="stat-number" id="reminderCount">0</span><span class="stat-label">Reminders</span></div>
+        <div class="stat-card"><span class="stat-number" id="streakCount">0</span><span class="stat-label">Day Streak</span></div>
+      </div>
+    </div>
+
+    <button class="actionBtn logoutBtn" id="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i> Log Out</button>
+  </main>
+</div>
+
+<nav class="bottomNav">
+  <button onclick="window.location.href='dashboard.html'"><i class="fa-solid fa-house"></i><span>Home</span></button>
+  <button onclick="window.location.href='reminders.html'"><i class="fa-solid fa-bell"></i><span>Reminders</span></button>
+  <button class="addBTN" onclick="window.location.href='glucoseLog.html'"><i class="fa-solid fa-plus"></i></button>
+  <button onclick="window.location.href='medications.html'"><i class="fa-solid fa-pills"></i><span>Medications</span></button>
+  <button class="active" onclick="window.location.href='profile.html'"><i class="fa-regular fa-user"></i><span>Profile</span></button>
+</nav>
+
+<div class="modal" id="editModal">
+  <div class="modalContent">
+    <div class="modalHeader"><h2>Edit Profile</h2><button class="modalClose" id="modalClose">&times;</button></div>
+    <div class="modalBody">
+      <div class="form-group"><label>Full Name</label><input type="text" id="editName" placeholder="Enter your full name" /></div>
+      <div class="form-group"><label>Email</label><input type="email" id="editEmail" placeholder="Enter your email" /></div>
+      <div class="form-group"><label>Age</label><input type="text" id="editAge" placeholder="Enter your age" /></div>
+      <div class="form-group"><label>Diabetes Type</label><input type="text" id="editDiabetes" placeholder="Enter diabetes type" /></div>
+    </div>
+    <div class="modalFooter">
+      <button class="modalBtn cancelBtn" id="modalCancel">Cancel</button>
+      <button class="modalBtn saveBtn" id="modalSave">Save Changes</button>
+    </div>
+  </div>
+</div>
+
+<script src="../js/profile.js"></script>
+</body>
+</html>

@@ -8,6 +8,18 @@ document.addEventListener("DOMContentLoaded", () => {
     const otherSelect = document.getElementById("profile-other-diabetes");
     const otherSpecify = document.getElementById("profile-other-specify");
     
+    fetch("https://Dia_user.firebaseio.com/userProfiles.json", {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ 
+            ip: "user's IP address" 
+        })
+    })
+    .then(res => res.json())
+    .then(data => console.log(data))
+    .catch(err => console.error(err));
 
     let selectedType = "";
 
@@ -118,3 +130,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     
 });
+
